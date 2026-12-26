@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ia712\Downloads\mp2-lab2\mp2-lab2-matrix\build\CMakeFiles\2cf7977eb008673c4af3141b982e5438\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{26094867-A65B-39B8-932C-F536CE5A3E69}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
