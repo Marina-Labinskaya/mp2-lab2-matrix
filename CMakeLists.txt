@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.5)
 
 set(PROJECT_NAME matrix)
 project(${PROJECT_NAME})
@@ -20,6 +20,7 @@ set(MP2_TESTS   "test_${PROJECT_NAME}")
 set(MP2_INCLUDE "${CMAKE_CURRENT_SOURCE_DIR}/include")
 
 include_directories("${MP2_INCLUDE}" gtest)
+add_definitions(-DGTEST_HAS_TR1_TUPLE=0)
 
 # BUILD
 add_subdirectory(include)
